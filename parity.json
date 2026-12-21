@@ -1,0 +1,202 @@
+{
+  "source": "3882274d58905ed8f01ed8d6dd57eb2c1db53c08",
+  "base": "https://tranviethaidn.github.io/jx3d/",
+  "capture": [
+    {
+      "file": "assets/house-C2sRH1xH.js",
+      "url": "https://tranviethaidn.github.io/jx3d/assets/house-C2sRH1xH.js",
+      "status": 200,
+      "local": {
+        "bytes": 891740,
+        "sha256": "b406f37e23d9569f07a4deb040a4eb2c9e2ea50929f2f899eaf862ad3d03f2a1"
+      },
+      "web": {
+        "bytes": 891740,
+        "sha256": "b406f37e23d9569f07a4deb040a4eb2c9e2ea50929f2f899eaf862ad3d03f2a1"
+      },
+      "identical": true
+    },
+    {
+      "file": "assets/house-YbwEFi2q.css",
+      "url": "https://tranviethaidn.github.io/jx3d/assets/house-YbwEFi2q.css",
+      "status": 200,
+      "local": {
+        "bytes": 6052,
+        "sha256": "ddd08fb45ab4d87dafbd6c23a447d920822cd7a6961c99434edcc69f06b5d1f7"
+      },
+      "web": {
+        "bytes": 6052,
+        "sha256": "ddd08fb45ab4d87dafbd6c23a447d920822cd7a6961c99434edcc69f06b5d1f7"
+      },
+      "identical": true
+    },
+    {
+      "file": "assets/index-DZeNtMy9.js",
+      "url": "https://tranviethaidn.github.io/jx3d/assets/index-DZeNtMy9.js",
+      "status": 200,
+      "local": {
+        "bytes": 11361038,
+        "sha256": "76f8f45ea15902457a700b5c048a7c3e35c3ebc5dd234e790ec6e2ce8faddfa6"
+      },
+      "web": {
+        "bytes": 11361038,
+        "sha256": "76f8f45ea15902457a700b5c048a7c3e35c3ebc5dd234e790ec6e2ce8faddfa6"
+      },
+      "identical": true
+    },
+    {
+      "file": "ba-lang-dawn.webp",
+      "url": "https://tranviethaidn.github.io/jx3d/ba-lang-dawn.webp",
+      "status": 200,
+      "local": {
+        "bytes": 340048,
+        "sha256": "da23b035747d4f81a877534d03e12e213830ce5629fbe050fe60997057b1a371"
+      },
+      "web": {
+        "bytes": 340048,
+        "sha256": "da23b035747d4f81a877534d03e12e213830ce5629fbe050fe60997057b1a371"
+      },
+      "identical": true
+    },
+    {
+      "file": "ba-lang-title.webp",
+      "url": "https://tranviethaidn.github.io/jx3d/ba-lang-title.webp",
+      "status": 200,
+      "local": {
+        "bytes": 111726,
+        "sha256": "a768bd50a60d04f6c57735f6a50f5ce7dd033daa13c70cd0ddccb37139b09666"
+      },
+      "web": {
+        "bytes": 111726,
+        "sha256": "a768bd50a60d04f6c57735f6a50f5ce7dd033daa13c70cd0ddccb37139b09666"
+      },
+      "identical": true
+    },
+    {
+      "file": "ba-lang.png",
+      "url": "https://tranviethaidn.github.io/jx3d/ba-lang.png",
+      "status": 200,
+      "local": {
+        "bytes": 3071942,
+        "sha256": "65d7f1e8a171020b0107784ec56195abcfb235ced6b774e36920a62e9bd23a7e"
+      },
+      "web": {
+        "bytes": 3071942,
+        "sha256": "65d7f1e8a171020b0107784ec56195abcfb235ced6b774e36920a62e9bd23a7e"
+      },
+      "identical": true
+    },
+    {
+      "file": "dancing-script/LICENSE",
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/LICENSE",
+      "status": 200,
+      "local": {
+        "bytes": 4442,
+        "sha256": "c02c0002d3bbd41a16933c162888c400469c7029f1362ca9d60d5ed20ea7d157"
+      },
+      "web": {
+        "bytes": 4442,
+        "sha256": "c02c0002d3bbd41a16933c162888c400469c7029f1362ca9d60d5ed20ea7d157"
+      },
+      "identical": true
+    },
+    {
+      "file": "dancing-script/files/dancing-script-latin-700-normal.woff2",
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/files/dancing-script-latin-700-normal.woff2",
+      "status": 200,
+      "local": {
+        "bytes": 25444,
+        "sha256": "06b326d772e3a68977c10711110f5f38255a007f3775795efbcd3862313b2d22"
+      },
+      "web": {
+        "bytes": 25444,
+        "sha256": "06b326d772e3a68977c10711110f5f38255a007f3775795efbcd3862313b2d22"
+      },
+      "identical": true
+    },
+    {
+      "file": "dancing-script/files/dancing-script-latin-ext-700-normal.woff2",
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/files/dancing-script-latin-ext-700-normal.woff2",
+      "status": 200,
+      "local": {
+        "bytes": 14032,
+        "sha256": "fb4ff88fc46327f2ec31197edda787bf9af729e81504dd307d772710aa829368"
+      },
+      "web": {
+        "bytes": 14032,
+        "sha256": "fb4ff88fc46327f2ec31197edda787bf9af729e81504dd307d772710aa829368"
+      },
+      "identical": true
+    },
+    {
+      "file": "dancing-script/files/dancing-script-vietnamese-700-normal.woff2",
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/files/dancing-script-vietnamese-700-normal.woff2",
+      "status": 200,
+      "local": {
+        "bytes": 4972,
+        "sha256": "3605b5c766f543f8c1b75a9e0484072f6e5265da3a8cc62eca187895901c5f3d"
+      },
+      "web": {
+        "bytes": 4972,
+        "sha256": "3605b5c766f543f8c1b75a9e0484072f6e5265da3a8cc62eca187895901c5f3d"
+      },
+      "identical": true
+    },
+    {
+      "file": "house.html",
+      "url": "https://tranviethaidn.github.io/jx3d/house.html",
+      "status": 200,
+      "local": {
+        "bytes": 3488,
+        "sha256": "6139b1860921c430defcfd9d41ae1f5f431951ab2af1029f0cbd01d8a22e903c"
+      },
+      "web": {
+        "bytes": 3488,
+        "sha256": "6139b1860921c430defcfd9d41ae1f5f431951ab2af1029f0cbd01d8a22e903c"
+      },
+      "identical": true
+    },
+    {
+      "file": "index.html",
+      "url": "https://tranviethaidn.github.io/jx3d/index.html",
+      "status": 200,
+      "local": {
+        "bytes": 5122,
+        "sha256": "91883f7ce94bda1daaf9ec38a4cf72b04c4f8ef8cd23d01f59e3d955f1e84e77"
+      },
+      "web": {
+        "bytes": 5122,
+        "sha256": "91883f7ce94bda1daaf9ec38a4cf72b04c4f8ef8cd23d01f59e3d955f1e84e77"
+      },
+      "identical": true
+    },
+    {
+      "file": "references/rural-house-analysis.png",
+      "url": "https://tranviethaidn.github.io/jx3d/references/rural-house-analysis.png",
+      "status": 200,
+      "local": {
+        "bytes": 2874146,
+        "sha256": "9e1d26fd0a778d9d83bb72bf55130c03ba16224ca6e00f52575b2efed890a4aa"
+      },
+      "web": {
+        "bytes": 2874146,
+        "sha256": "9e1d26fd0a778d9d83bb72bf55130c03ba16224ca6e00f52575b2efed890a4aa"
+      },
+      "identical": true
+    },
+    {
+      "file": "three-LICENSE.txt",
+      "url": "https://tranviethaidn.github.io/jx3d/three-LICENSE.txt",
+      "status": 200,
+      "local": {
+        "bytes": 1081,
+        "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      },
+      "web": {
+        "bytes": 1081,
+        "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      },
+      "identical": true
+    }
+  ]
+}

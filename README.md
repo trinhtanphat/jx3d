@@ -1,0 +1,4 @@
+# Ba Lang Huyen: exact public Pages snapshot
+Captured from https://tranviethaidn.github.io/jx3d/ and compared against a clean Node 24 build of https://github.com/tranviethaidn/jx3d at 3882274d58905ed8f01ed8d6dd57eb2c1db53c08.
+All 14 published build files match byte-for-byte (see parity.json). Original Git source, attribution, credits, and build history remain unmodified on main. This archive branch intentionally holds no workflows.
+All files reside in site/. Serve that folder over local HTTP to run it. The upstream project is credited in the linked source and the mirrored font license is retained. browser-requests.json contains sampled Chromium requests; upstream npc.html is not part of the published build and returns 404.

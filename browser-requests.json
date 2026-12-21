@@ -1,0 +1,91 @@
+{
+  "pages": [
+    {
+      "page": "https://tranviethaidn.github.io/jx3d/?webgl&low",
+      "title": "Ba Lăng Huyện",
+      "canvas": false,
+      "loaded": false
+    },
+    {
+      "page": "https://tranviethaidn.github.io/jx3d/?webgl&low&snow",
+      "title": "Ba Lăng Huyện",
+      "canvas": true,
+      "loaded": false
+    },
+    {
+      "page": "https://tranviethaidn.github.io/jx3d/house.html",
+      "title": "Nhà thôn quê · Nghiên cứu kiến trúc",
+      "canvas": true,
+      "loaded": false
+    },
+    {
+      "page": "https://tranviethaidn.github.io/jx3d/npc.html",
+      "title": "Page not found · GitHub Pages",
+      "canvas": false,
+      "loaded": false
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/?webgl&low",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/ba-lang-dawn.webp",
+      "status": 200,
+      "mimeType": "image/webp"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/ba-lang-title.webp",
+      "status": 200,
+      "mimeType": "image/webp"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/files/dancing-script-latin-700-normal.woff2",
+      "status": 200,
+      "mimeType": "font/woff2"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/dancing-script/files/dancing-script-vietnamese-700-normal.woff2",
+      "status": 200,
+      "mimeType": "font/woff2"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/?webgl&low&snow",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/assets/index-DZeNtMy9.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/house.html",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/assets/house-YbwEFi2q.css",
+      "status": 200,
+      "mimeType": "text/css"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/assets/house-C2sRH1xH.js",
+      "status": 200,
+      "mimeType": "application/javascript"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/references/rural-house-analysis.png",
+      "status": 200,
+      "mimeType": "image/png"
+    },
+    {
+      "url": "https://tranviethaidn.github.io/jx3d/npc.html",
+      "status": 404,
+      "mimeType": "text/html"
+    }
+  ],
+  "errors": []
+}
